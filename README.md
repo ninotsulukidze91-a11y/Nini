@@ -1,4 +1,4 @@
-# Nini
+#  hw01-hello
 Hello world
 I am very motivated
 PS C:\Users\Nini\Desktop\10X\10x-js> node -v
